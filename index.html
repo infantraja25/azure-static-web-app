@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Azure Static Web App</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #eef5ff;
+            padding: 40px;
+        }
+        input, select, button {
+            padding: 10px;
+            margin: 8px;
+        }
+        button {
+            background: green;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Dynamic Text Generator</h1>
+    <p>Infant Raja G - URK24CS9033</p>
+
+    <input id="txt" placeholder="Enter your text">
+    <br>
+
+    Text Color:
+    <input type="color" id="color">
+    <br>
+
+    Background Color:
+    <input type="color" id="bg" value="#ffff00">
+    <br>
+
+    <button onclick="generate()">Generate</button>
+
+    <h2 id="output"></h2>
+
+    <script>
+        function generate() {
+            let output = document.getElementById("output");
+            output.innerText = document.getElementById("txt").value;
+            output.style.color = document.getElementById("color").value;
+            output.style.backgroundColor = document.getElementById("bg").value;
+        }
+    </script>
+
+</body>
+</html>
